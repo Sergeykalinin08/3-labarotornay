@@ -1,0 +1,12 @@
+quest:
+  duration_seconds: 120
+  required_blocks: 10
+  reward_xp: 50
+
+messages:
+  start: "&eКвест начат! Срубите %blocks% блоков дерева за %time% секунд."
+  progress: "&7Прогресс: &a%current%/%required%"
+  success: "&aКвест выполнен! Вы получили %xp% опыта."
+  fail: "&cКвест провален! Время вышло. Вы погибли."
+  stats: "&7Выполнено: &a%completed% &7| Провалено: &c%failed%"
+  actionbar: "&cТаймер: &f%time% &7| &aДерево: &f%current%/%required%"
